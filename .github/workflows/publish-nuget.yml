@@ -11,6 +11,9 @@ on:
 jobs:
   pack-and-publish:
     runs-on: ubuntu-latest
+    permissions:
+      id-token: write # required for NuGet Trusted Publishing (OIDC)
+      contents: read
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -32,9 +35,15 @@ jobs:
           dotnet pack StrongTypedCacheLibrary/StrongTypedCacheLibrary.csproj -c Release -o out /p:ContinuousIntegrationBuild=true
           dotnet pack StrongTypedCache.Extensions/StrongTypedCache.Extensions.csproj -c Release -o out /p:ContinuousIntegrationBuild=true
 
+      - name: NuGet login
+        id: login
+        uses: NuGet/login@v1
+        with:
+          user: Krzysztof93
+
       - name: Publish to NuGet.org
         env:
-          NUGET_API_KEY: ${{ secrets.NUGET_API_KEY }}
+          NUGET_API_KEY: ${{ steps.login.outputs.NUGET_API_KEY }}
         run: |
           dotnet nuget push out/*.nupkg \
             -k "$NUGET_API_KEY" \

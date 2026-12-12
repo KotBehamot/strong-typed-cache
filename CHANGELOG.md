@@ -4,6 +4,15 @@ All notable changes to this project will be documented in this file.
 
 The format is based on Keep a Changelog and this project adheres to Semantic Versioning.
 
+## [1.2.0] - 2026-12-12
+
+### Added
+- Package icon for all NuGet packages.
+
+### Changed
+- Updated `Microsoft.Extensions.*` dependencies from 9.0.8 to 10.0.10.
+- CI: Publish to NuGet.org with Trusted Publishing (OIDC) instead of a long-lived API key.
+
 ## [1.1.0] - 2025-10-27
 
 ### Added

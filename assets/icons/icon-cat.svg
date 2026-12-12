@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>StrongTypedCache: cat with generic brackets for eyes and a lightning bolt</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9B7BFF"/>
+      <stop offset="1" stop-color="#5B34D6"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="26" fill="url(#bg)"/>
+  <path fill="#15102A" d="M24 15C26 14 28 14.5 30 16L50 33C54.5 31.7 59 31 64 31C69 31 73.5 31.7 78 33L98 16C100 14.5 102 14 104 15C106 16 107 18 107 20L110 61C111 65 111.5 68 111.5 72C111.5 97 91 115 64 115C37 115 16.5 97 16.5 72C16.5 68 17 65 18 61L21 20C21 18 22 16 24 15Z"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M45 56L29 71L45 86"/>
+    <path d="M83 56L99 71L83 86"/>
+  </g>
+  <path fill="#FFB81C" stroke="#FFB81C" stroke-width="3" stroke-linejoin="round" d="M69 46L52 75H62L58 99L76 68H66Z"/>
+</svg>
